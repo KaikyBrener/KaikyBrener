@@ -28,6 +28,12 @@ Curso Análise e Desenvolvimento de Sistemas na UniSales e sou Técnico em Infor
 
 ## Projetos
 
+### [Prova-On — sistema de provas online](https://provan-on.vercel.app)
+
+O professor cria a prova e compartilha um código de acesso; o aluno entra com nome, data de nascimento e o código, recebe um PIN para voltar, responde e vê a nota depois que a prova encerra.
+
+`ASP.NET Core 10` `Entity Framework Core` `PostgreSQL` `Next.js` `React` `TypeScript` `Docker` `xUnit` `Playwright`
+
 ### [CentralHub — integração de centrais de alarme](https://github.com/KaikyBrener/centralhub)
 MVP para cadastrar prédios e centrais de alarme, testar a conexão, enviar comandos a saídas PGM e manter o histórico. O SDK usa o padrão de adaptadores (Intelbras, JFL e um adaptador fake para testes). O protocolo JFL está implementado, ainda sem validação em hardware; o da Intelbras está incompleto.
 `ASP.NET Core 9` · `EF Core` · `SQLite` · `React` · `TypeScript` · `Vite`
