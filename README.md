@@ -4,7 +4,7 @@
 
 **Desenvolvedor em formação · TI · QA · Backend**
 
-Vila Velha, ES · Engenharia de Software
+Vila Velha, ES · Análise e Desenvolvimento de Sistemas
 
 </div>
 
@@ -12,7 +12,7 @@ Vila Velha, ES · Engenharia de Software
 
 ## Sobre mim
 
-Estudo Engenharia de Software e trabalho com suporte de TI, incluindo sistemas de CFTV e controle de acesso. Fora do trabalho, construo projetos próprios, principalmente backend, APIs e integração de sistemas.
+Curso Análise e Desenvolvimento de Sistemas na UniSales e sou Técnico em Informática pelo Senac. Trabalho com TI: suporte, CFTV, controle de acesso e desenvolvimento. Fora do trabalho, construo projetos próprios, principalmente backend, APIs e integração de sistemas.
 
 **Foco atual:** C# e .NET, APIs, integração de sistemas e testes de software (QA).
 
@@ -20,16 +20,16 @@ Estudo Engenharia de Software e trabalho com suporte de TI, incluindo sistemas d
 
 | | |
 |---|---|
-| **Linguagens** | C#, JavaScript, TypeScript, Python, Java |
-| **Backend** | ASP.NET Core, Entity Framework Core |
-| **Frontend** | React, Vite, Tailwind CSS, HTML, CSS |
+| **Linguagens** | C#, JavaScript, TypeScript, PHP, Python, Java |
+| **Backend** | ASP.NET Core, Entity Framework Core, CakePHP |
+| **Frontend** | React, Next.js, Vite, Tailwind CSS, HTML, CSS |
 | **Banco de dados** | SQLite, MySQL, PostgreSQL (Supabase) |
 | **Ferramentas** | Git, GitHub, Docker |
 
 ## Projetos
 
-### [CentralHub — integração de centrais de alarme](https://github.com/KaikyBrener/Integra-o-central-de-alarmes)
-MVP para cadastrar prédios e centrais de alarme, testar a conexão, enviar comandos a saídas PGM e manter o histórico. O SDK usa o padrão de adaptadores (Intelbras, JFL e um adaptador fake para testes).
+### [CentralHub — integração de centrais de alarme](https://github.com/KaikyBrener/centralhub)
+MVP para cadastrar prédios e centrais de alarme, testar a conexão, enviar comandos a saídas PGM e manter o histórico. O SDK usa o padrão de adaptadores (Intelbras, JFL e um adaptador fake para testes). O protocolo JFL está implementado, ainda sem validação em hardware; o da Intelbras está incompleto.
 `ASP.NET Core 9` · `EF Core` · `SQLite` · `React` · `TypeScript` · `Vite`
 
 ### [BioControl — controle de presença por biometria](https://github.com/KaikyBrener/BioControl)
@@ -44,7 +44,7 @@ App web que roda no navegador: converte imagem em Base64 e vice-versa, comprime 
 Sistema web mobile-first para jovens, grupos, encontros, chamada de presença, alertas de faltas consecutivas e tarefas de acompanhamento. O banco recalcula as faltas ao salvar a chamada e abre o alerta sozinho; as regras de acesso ficam no Postgres (Row Level Security).
 `React 19` · `TypeScript` · `Vite` · `Tailwind CSS` · `Supabase` · `Vitest` · `Playwright`
 
-### [Comparador de nomes](https://github.com/KaikyBrener/comparador-nomes-control-id)
+### [Comparador de nomes](https://github.com/KaikyBrener/ComparadorDeNomes)
 Compara a lista de nomes do sistema com a do dispositivo Control ID e indica quem deve ser removido do controle de acesso. API mínima em C# com normalização de acentos e espaços e detecção de nomes parecidos.
 `C#` · `ASP.NET Core`
 
@@ -52,9 +52,13 @@ Compara a lista de nomes do sistema com a do dispositivo Control ID e indica que
 Aplicativo desktop para converter vídeos com FFmpeg, com detecção de GPU, backup e restauração das configurações e instalador próprio. Distribuído como executável com PyInstaller e Inno Setup.
 `Python` · `PySide6` · `FFmpeg` · `SQLite` · `PyInstaller` · `pytest`
 
-### [Kaiky Assistant — assistente pessoal no Discord](https://github.com/KaikyBrener/Kaiky-Assistent)
+### Kaiky Assistant — assistente pessoal no Discord (repositório privado)
 Bot de tarefas e lembretes que roda no plano gratuito do Cloudflare Workers, usando Interactions HTTP em vez de conexão permanente. Guarda tarefas e registros de bugs no D1, envia um relatório diário pela manhã e lembra prazos automaticamente, sem notificações duplicadas.
 `JavaScript` · `Cloudflare Workers` · `D1` · `Cron Triggers` · `Discord API`
+
+### [Checklist de baias — equipamentos por turno](https://github.com/KaikyBrener/ChecklistBaias)
+Sistema para registrar, a cada troca de turno, o estado dos equipamentos de centrais de monitoramento, com histórico de defeitos, acompanhamento do conserto e painel de indicadores.
+`Node.js` · `Express` · `SQLite` · `React` · `TypeScript` · `Docker`
 
 Veja todos os projetos em [meus repositórios](https://github.com/KaikyBrener?tab=repositories).
 
